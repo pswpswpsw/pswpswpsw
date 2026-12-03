@@ -1,44 +1,50 @@
-I am an Assistant Professor in the <a href="https://mane.rpi.edu/">Department of Mechanical, Aerospace, and Nuclear Engineering</a> at <a href="https://www.rpi.edu/">Rensselaer Polytechnic Institute</a>, and an affiliated faculty member of the <a href="https://airc.rpi.edu/people/faculty">Rensselaer-IBM Artificial Intelligence Research Collaboration</a>.
+I am an Assistant Professor in the [Department of Mechanical, Aerospace, and Nuclear Engineering](https://mane.rpi.edu/) at [Rensselaer Polytechnic Institute](https://www.rpi.edu/), where I lead the [**Computational Scientific Machine Learning (CSML) Lab**](https://github.com/csml-rpi). I am also affiliated with the [Rensselaer–IBM Artificial Intelligence Research Collaboration](https://airc.rpi.edu/people/faculty).
 
-I lead the <strong>Computational Scientific Machine Learning (CSML) Lab</strong> at RPI. My work sits at the intersection of <strong>fluid mechanics</strong>, <strong>nonlinear dynamical systems</strong>, <strong>scientific machine learning</strong>, and <strong>agentic AI for computational science</strong>.
+My group develops numerical and machine learning methods for prediction, inverse problems, and control in complex physical systems. Fluid dynamics is a central application, from modeling turbulence to developing AI tools that help researchers run and evaluate simulations.
 
-Broadly, my research has evolved from <strong>computational fluid dynamics and turbulence modeling</strong>, to <strong>data-driven modeling of nonlinear systems</strong>, to <strong>physics-informed learning and operator learning</strong>, and more recently to <strong>scientific foundation models</strong> and <strong>AI agents for scientific computing</strong>. Across these directions, my goal is to develop **computational scientific machine learning models** that are physically grounded, computationally reliable, and useful for real scientific and engineering workflows.
+## Research Directions
 
-## Research Areas
+- **Scientific machine learning for physical systems.** We combine governing equations and data to build models for simulation and inference. Our work includes physics-informed learning, neural operators, and data-driven turbulence closures.
+- **Dynamical systems and reduced-order modeling.** We use Koopman methods to identify, predict, and control nonlinear dynamics. We develop compact representations of spatiotemporal fields for modeling large-scale systems.
+- **AI for scientific computing.** We build agents and fine-tune language models for scientific simulation. Our work in computational fluid dynamics (CFD) spans OpenFOAM case setup, study design, and analysis. We develop benchmarks for scientific task formulation and simulation, and explore scientific foundation models.
 
-<p>
-  <img src="https://img.shields.io/badge/Scientific%20Machine%20Learning-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Koopman%20Dynamics-purple?style=flat-square" />
-  <img src="https://img.shields.io/badge/Reduced%20Order%20Modeling-teal?style=flat-square" />
-  <img src="https://img.shields.io/badge/Operator%20Learning-orange?style=flat-square" />
-  <img src="https://img.shields.io/badge/Scientific%20Foundation%20Models-red?style=flat-square" />
-  <img src="https://img.shields.io/badge/Agentic%20AI-darkgrey?style=flat-square" />
-</p>
+## Research Software, Benchmarks, and Data
 
-- scientific machine learning for physical systems  
-- data-driven sensing, modeling, and control of nonlinear dynamics  
-- Koopman learning and reduced-order modeling  
-- neural operators and mesh-agnostic scientific representations  
-- scientific foundation models  
-- agentic AI for simulation and scientific workflows  
+### AI for Scientific Computing
 
-## Selected Research Highlights
+- [**Foam-Agent**](https://github.com/csml-rpi/Foam-Agent) — AI agents for setting up and running OpenFOAM simulations
+- [**FoamGPT**](https://github.com/csml-rpi/FoamGPT) — fine-tuning open-weight language models for OpenFOAM workflows
+- [**AI-CFD-Scientist**](https://github.com/csml-rpi/AI-CFD-Scientist) — agent-based workflows for designing, running, and analyzing CFD studies
 
-_A recurring theme in my research is the development of learning-based methods that remain faithful to physics while becoming more useful for real scientific and engineering workflows._
+### Benchmarks and Datasets
 
-### 🌪️ CFD, Turbulence, and Data-Driven Closures
-This line of work began with high-speed and compressible flow physics, and gradually expanded toward machine-learning-assisted turbulence modeling and closure discovery.
+- [**CFDLLMBench**](https://github.com/NLR-Theseus/cfdllmbench) — benchmarks for CFD knowledge, numerical reasoning, and OpenFOAM workflows
+- [**SciConvBench**](https://github.com/csml-rpi/SciConvBench) — evaluates how well language models clarify ambiguous or inconsistent computational science tasks
+- [**DiagramBank**](https://github.com/csml-rpi/DiagramBank) — dataset of scientific schematics paired with figure and paper context
 
-**Selected works**
+### Dynamical Systems and Model Reduction
+
+- [**PyKoopman**](https://github.com/dynamicslab/pykoopman) — Python library for data-driven Koopman operator learning
+- [**NIF**](https://github.com/pswpswpsw/nif) — neural implicit representations for mesh-agnostic reduced-order modeling
+- [**stirk**](https://github.com/csml-rpi/stirk) — research code for noise-robust Koopman learning and control
+- [**Deep Autoencoder with SVD Convergence**](https://github.com/csml-rpi/deep-ae-with-svd-convergence) — hybrid autoencoders for dimensionality reduction of simulation data
+
+## Selected Papers
+
+[Full publication list](https://www.shaowupan.com/projects.html)
+
+<details>
+<summary>Browse selected papers by topic</summary>
+
+### CFD, Turbulence, and Data-Driven Closures
+
 - [Combustion Heat-Release Effects on Supersonic Compressible Turbulent Boundary Layers](https://doi.org/10.2514/1.J053585)
 - [The role of bulk viscosity on the decay of compressible, homogeneous, isotropic turbulence](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/role-of-bulk-viscosity-on-the-decay-of-compressible-homogeneous-isotropic-turbulence/96619135BA0A3ACB20EAC44ADF8261D1)
 - [Data-driven Discovery of Closure Models](https://arxiv.org/abs/1803.09318)
 - [Prediction of Aerodynamic Flow Fields Using Convolutional Neural Networks](https://link.springer.com/article/10.1007/s00466-019-01740-0)
 
-### 🔄 Koopman Dynamics and Nonlinear Systems
-A sustained thread in my work has been the search for stable, interpretable, and data-driven representations of nonlinear dynamics for prediction, identification, and control.
+### Koopman Dynamics and Nonlinear Systems
 
-**Selected works**
 - [Long-time predictive modeling of nonlinear dynamical systems using neural networks](https://arxiv.org/abs/1805.12547)
 - [Physics-Informed Probabilistic Learning of Linear Embeddings of Non-linear Dynamics With Guaranteed Stability](https://arxiv.org/abs/1906.03663)
 - [On the Structure of Time-delay Embedding in Linear Models of Non-linear Dynamical Systems](https://arxiv.org/abs/1902.05198)
@@ -47,10 +53,8 @@ A sustained thread in my work has been the search for stable, interpretable, and
 - [Learning Noise-Robust Stable Koopman Operator for Control With Hankel DMD](https://arxiv.org/abs/2408.06607)
 - [PyKoopman: A Python Package for Data-Driven Approximation of the Koopman Operator](https://joss.theoj.org/papers/10.21105/joss.05881)
 
-### 🧠 Physics-Informed Learning, Neural Representations, and Operator Learning
-This work bridges governing equations and machine learning through physics constraints, neural implicit representations, and operator-based surrogates for scientific computing.
+### Physics-Informed Learning, Neural Representations, and Operator Learning
 
-**Selected works**
 - [Surrogate Modeling for Fluid Flows Based on Physics-Constrained Deep Learning Without Simulation Data](https://arxiv.org/abs/1906.02382)
 - [Stiff-PINN: Physics-Informed Neural Network for Stiff Chemical Kinetics](https://arxiv.org/abs/2011.04520)
 - [Particle reconstruction of volumetric particle image velocimetry with strategy of machine learning](https://link.springer.com/article/10.1186/s42774-021-00087-6)
@@ -59,26 +63,14 @@ This work bridges governing equations and machine learning through physics const
 - [Surrogate modeling of heat transfer under flow fluctuation conditions using Fourier Basis-Deep Operator Network with uncertainty quantification](https://www.sciencedirect.com/science/article/abs/pii/S0149197025002938)
 - [Characterization of DeepONet Performance for Neutron Transport Modeling](https://doi.org/10.1080/00295639.2025.2586955)
 
-### 🧩 Reduced-Order Modeling and Scientific Computing
-A connected direction has been the construction of compact yet expressive representations for complex systems, especially when standard low-rank approximations become limiting.
-
-**Selected works**
+### Reduced-Order Modeling and Scientific Computing
 - [Neural Implicit Flow: a mesh-agnostic dimensionality reduction paradigm of spatio-temporal data](https://arxiv.org/abs/2204.03216)
 - [Beyond the Kolmogorov Barrier: A Learnable Weighted Hybrid Autoencoder for Model Order Reduction](https://arxiv.org/abs/2410.18148)
 
-### 🤖 Agentic AI for Computational Science
-More recently, my group has been building AI systems that can assist, automate, and scale scientific computing workflows, especially for CFD and engineering simulation.
+### AI Agents for Scientific Computing
 
-**Selected works**
 - [Foam-Agent: Towards Automated Intelligent CFD Workflows](https://arxiv.org/abs/2505.04997)
 - [FoamGPT: Fine-Tuning Large Language Model for Agentic Automation of CFD Simulations with OpenFOAM](https://ml4physicalsciences.github.io/2025/files/NeurIPS_ML4PS_2025_271.pdf)
 - [Code2MCP: Transforming Code Repositories into MCP Services](https://arxiv.org/abs/2509.05941)
 
----
-
-## Selected Software and Open Research Artifacts
-
-- [**PyKoopman**](https://github.com/dynamicslab/pykoopman) — Python library for data-driven Koopman operator learning
-- [**Foam-Agent**](https://github.com/csml-rpi/foam-agent) — agentic AI framework for automated OpenFOAM workflows
-- [**NIF**](https://github.com/pswpswpsw/nif) — Neural Implicit Flow for mesh-agnostic reduced-order modeling
-- [**CFDLLMBench**](https://github.com/csml-rpi/cfd-llm-bench) — benchmarking LLMs on computational fluid dynamics tasks
+</details>
